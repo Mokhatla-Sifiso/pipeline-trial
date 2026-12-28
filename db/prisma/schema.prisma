@@ -4,6 +4,5 @@ datasource db {
 
 model Thing {
   id    String  @id
-  note  String?
   extra String?
 }
