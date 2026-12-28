@@ -1,0 +1,4 @@
+node_modules/
+.next/
+lighthouse-reports/
+test-results/

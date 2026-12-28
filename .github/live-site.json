@@ -1,0 +1,12 @@
+{
+  "site": "https://example.com",
+  "versionPath": "/version",
+  "gateAction": null,
+  "earlyFont": null,
+  "pages": [
+    {
+      "path": "/",
+      "gated": false
+    }
+  ]
+}

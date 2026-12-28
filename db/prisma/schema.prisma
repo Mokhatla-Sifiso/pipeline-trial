@@ -1,0 +1,9 @@
+datasource db {
+  provider = "postgresql"
+}
+
+model Thing {
+  id    String  @id
+  note  String?
+  extra String?
+}
