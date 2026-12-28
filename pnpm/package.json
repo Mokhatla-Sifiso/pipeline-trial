@@ -16,6 +16,9 @@
   "dependencies": {
     "ms": "2.1.3"
   },
+  "optionalDependencies": {
+    "minimist": "0.0.8"
+  },
   "devDependencies": {
     "@playwright/test": "1.63.0"
   }
