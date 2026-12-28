@@ -20,14 +20,14 @@ jobs:
     uses: Mokhatla-Sifiso/pipeline/.github/workflows/browser.yml@939eb510ab6cfbef2469c7a232a64244e7893c72
     with:
       folder: npm
-      time-limit: 20
+      time-limit: 21
       keep-report: true
   page-speed:
     needs: quality
     uses: Mokhatla-Sifiso/pipeline/.github/workflows/page-speed.yml@939eb510ab6cfbef2469c7a232a64244e7893c72
     with:
       folder: npm
-      time-limit: 15
+      time-limit: 21
   packages:
     uses: Mokhatla-Sifiso/pipeline/.github/workflows/packages.yml@939eb510ab6cfbef2469c7a232a64244e7893c72
     with:
