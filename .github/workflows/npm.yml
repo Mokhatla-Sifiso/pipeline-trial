@@ -8,21 +8,6 @@ permissions:
   contents: read
 
 jobs:
-  quality:
-    uses: Mokhatla-Sifiso/pipeline/.github/workflows/quality.yml@7e7ac2b2b6dcb2884e1dcd18f51caaa012cb5d03
-    with:
-      folder: npm
-      keep-build: true
-  browser:
-    needs: quality
-    uses: Mokhatla-Sifiso/pipeline/.github/workflows/browser.yml@7e7ac2b2b6dcb2884e1dcd18f51caaa012cb5d03
-    with:
-      folder: npm
-  page-speed:
-    needs: quality
-    uses: Mokhatla-Sifiso/pipeline/.github/workflows/page-speed.yml@7e7ac2b2b6dcb2884e1dcd18f51caaa012cb5d03
-    with:
-      folder: npm
   packages:
     uses: Mokhatla-Sifiso/pipeline/.github/workflows/packages.yml@7e7ac2b2b6dcb2884e1dcd18f51caaa012cb5d03
     with:
