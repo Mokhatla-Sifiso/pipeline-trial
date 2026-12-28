@@ -1,0 +1,14 @@
+name: database
+
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, edited]
+
+permissions:
+  contents: read
+
+jobs:
+  database:
+    uses: Mokhatla-Sifiso/pipeline/.github/workflows/database.yml@7e7ac2b2b6dcb2884e1dcd18f51caaa012cb5d03
+    with:
+      folder: db
