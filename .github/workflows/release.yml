@@ -2,7 +2,7 @@ name: release
 
 on:
   push:
-    branches: [main]
+    branches: [trial/fails-release-permission]
 
 permissions:
   contents: read
@@ -12,4 +12,3 @@ jobs:
     uses: Mokhatla-Sifiso/pipeline/.github/workflows/release.yml@7e7ac2b2b6dcb2884e1dcd18f51caaa012cb5d03
     permissions:
       contents: write
-      pull-requests: write
