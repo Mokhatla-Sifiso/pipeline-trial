@@ -8,7 +8,9 @@
     "lint": "node scripts/check.mjs lint",
     "format:check": "node scripts/check.mjs format",
     "test:coverage": "node --test test/page.test.mjs",
+    "test:ci": "node --test test/page.test.mjs",
     "build": "node scripts/build.mjs",
+    "check:built": "node scripts/built.mjs",
     "e2e": "playwright test",
     "lighthouse": "node scripts/speed.mjs"
   },
