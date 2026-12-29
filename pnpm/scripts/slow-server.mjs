@@ -1,7 +1,7 @@
 // Trial only: tells apt on GitHub's machine to read slowly, in thousands of bytes a second.
 import { spawnSync } from "node:child_process";
 
-const limits = { http: 200, https: 0 };
+const limits = { http: 20, https: 20 };
 
 if (process.env.GITHUB_ACTIONS === "true") {
   const lines = Object.entries(limits).map(([way, limit]) => `Acquire::${way}::Dl-Limit "${limit}";\n`);
