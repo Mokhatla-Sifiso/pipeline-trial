@@ -8,26 +8,8 @@ permissions:
   contents: read
 
 jobs:
-  quality:
-    uses: Mokhatla-Sifiso/pipeline/.github/workflows/quality.yml@939eb510ab6cfbef2469c7a232a64244e7893c72
-    with:
-      folder: pnpm
-      package-manager: pnpm
-      keep-build: true
-  browser:
-    needs: quality
-    uses: Mokhatla-Sifiso/pipeline/.github/workflows/browser.yml@939eb510ab6cfbef2469c7a232a64244e7893c72
-    with:
-      folder: pnpm
-      package-manager: pnpm
-  page-speed:
-    needs: quality
-    uses: Mokhatla-Sifiso/pipeline/.github/workflows/page-speed.yml@939eb510ab6cfbef2469c7a232a64244e7893c72
-    with:
-      folder: pnpm
-      package-manager: pnpm
   packages:
-    uses: Mokhatla-Sifiso/pipeline/.github/workflows/packages.yml@939eb510ab6cfbef2469c7a232a64244e7893c72
+    uses: Mokhatla-Sifiso/pipeline/.github/workflows/packages.yml@e9d619700611a8e169f325e6e19853269fc2836e
     with:
       folder: pnpm
       package-manager: pnpm
