@@ -9,8 +9,8 @@ permissions:
 
 jobs:
   change-form:
-    uses: Mokhatla-Sifiso/pipeline/.github/workflows/change-form.yml@939eb510ab6cfbef2469c7a232a64244e7893c72
+    uses: Mokhatla-Sifiso/pipeline/.github/workflows/change-form.yml@e9d619700611a8e169f325e6e19853269fc2836e
   secrets:
-    uses: Mokhatla-Sifiso/pipeline/.github/workflows/secrets.yml@939eb510ab6cfbef2469c7a232a64244e7893c72
+    uses: Mokhatla-Sifiso/pipeline/.github/workflows/secrets.yml@e9d619700611a8e169f325e6e19853269fc2836e
   code-scan:
-    uses: Mokhatla-Sifiso/pipeline/.github/workflows/code-scan.yml@939eb510ab6cfbef2469c7a232a64244e7893c72
+    uses: Mokhatla-Sifiso/pipeline/.github/workflows/code-scan.yml@e9d619700611a8e169f325e6e19853269fc2836e

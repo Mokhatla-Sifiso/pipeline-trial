@@ -9,6 +9,6 @@ permissions:
 
 jobs:
   database:
-    uses: Mokhatla-Sifiso/pipeline/.github/workflows/database.yml@939eb510ab6cfbef2469c7a232a64244e7893c72
+    uses: Mokhatla-Sifiso/pipeline/.github/workflows/database.yml@e9d619700611a8e169f325e6e19853269fc2836e
     with:
       folder: db
