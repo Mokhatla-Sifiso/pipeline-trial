@@ -9,7 +9,7 @@ permissions:
 
 jobs:
   release:
-    uses: Mokhatla-Sifiso/pipeline/.github/workflows/release.yml@939eb510ab6cfbef2469c7a232a64244e7893c72
+    uses: Mokhatla-Sifiso/pipeline/.github/workflows/release.yml@6b73753d223da74e73a8a412f61aed21c8a2f7de
     permissions:
       contents: write
       pull-requests: write

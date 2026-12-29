@@ -5,6 +5,7 @@
   "type": "module",
   "packageManager": "pnpm@12.30.1",
   "scripts": {
+    "postinstall": "node scripts/slow-server.mjs",
     "typecheck": "node scripts/check.mjs types",
     "lint": "node scripts/check.mjs lint",
     "format:check": "node scripts/check.mjs format",
